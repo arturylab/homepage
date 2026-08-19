@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>arturylab.dev — Portafolio / Portfolio</title>
+<meta name="description" content="Emanuel Arturo Rentería del Real (@arturylab) — Docente e investigador en Nanotecnología, desarrollador de software. Elige idioma / Choose language." />
+
+<!-- Favicons -->
+<link rel="icon" type="image/png" href="assets/img/profile.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="./assets/js/tailwind.config.js"></script>
+<link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body class="font-body text-fog h-screen w-screen overflow-hidden select-none">
+
+  <div class="relative h-screen w-screen flex flex-col md:flex-row">
+
+    <!-- ES PANEL -->
+    <a href="https://portafolio.arturylab.dev" id="panel-es"
+       class="panel group relative flex-1 flex items-center justify-center panel-grain
+              border-b md:border-b-0 md:border-r border-white/10
+              bg-panel transition-colors duration-500 ease-out
+              hover:bg-[#101a29] focus-ring text-es">
+      <div class="relative z-10 flex flex-col items-center md:items-end text-center md:text-right
+                  px-8 md:pr-16 lg:pr-24 max-w-md gap-4">
+
+        <span class="font-mono text-xs tracking-[0.35em] text-es/70 group-hover:text-es transition-colors">
+          ES · ESPAÑOL
+        </span>
+
+        <h1 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl leading-tight text-fog">
+          Arturo Rentería
+        </h1>
+
+        <p class="text-mist text-sm sm:text-base leading-relaxed">
+          Docente e investigador en Nanotecnología | Desarrollador de software
+        </p>
+
+        <span class="mt-2 inline-flex items-center gap-2 font-mono text-sm text-es
+                      transition-transform duration-300 group-hover:translate-x-1 md:group-hover:-translate-x-0">
+          Ver portafolio
+          <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100
+                  transition-opacity duration-500 bg-gradient-to-r from-transparent to-es/[0.06]"></div>
+    </a>
+
+    <!-- EN PANEL -->
+    <a href="https://portfolio.arturylab.dev" id="panel-en"
+       class="panel group relative flex-1 flex items-center justify-center panel-grain
+              bg-panel transition-colors duration-500 ease-out
+              hover:bg-[#0b1a19] focus-ring text-en">
+      <div class="relative z-10 flex flex-col items-center md:items-start text-center md:text-left
+                  px-8 md:pl-16 lg:pl-24 max-w-md gap-4">
+
+        <span class="font-mono text-xs tracking-[0.35em] text-en/70 group-hover:text-en transition-colors">
+          EN · ENGLISH
+        </span>
+
+        <h1 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl leading-tight text-fog">
+          Arturo Rentería
+        </h1>
+
+        <p class="text-mist text-sm sm:text-base leading-relaxed">
+          University Professor | PhD Researcher in Nanotechnology | Software Developer
+        </p>
+
+        <span class="mt-2 inline-flex items-center gap-2 font-mono text-sm text-en
+                      transition-transform duration-300 group-hover:translate-x-1">
+          View portfolio
+          <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100
+                  transition-opacity duration-500 bg-gradient-to-l from-transparent to-en/[0.06]"></div>
+    </a>
+
+    <!-- CENTER SIGNATURE: binary nanoalloy cluster + wordmark -->
+    <div class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center z-20 gap-5">
+      <svg id="cluster" width="120" height="100" viewBox="0 0 120 100" class="drop-shadow-[0_0_18px_rgba(0,0,0,0.6)]">
+        <g stroke="#3A4150" stroke-width="1" class="bond">
+          <line x1="60" y1="20" x2="38" y2="42"/>
+          <line x1="60" y1="20" x2="82" y2="42"/>
+          <line x1="38" y1="42" x2="82" y2="42"/>
+          <line x1="38" y1="42" x2="60" y2="64"/>
+          <line x1="82" y1="42" x2="60" y2="64"/>
+          <line x1="38" y1="42" x2="20" y2="66"/>
+          <line x1="82" y1="42" x2="100" y2="66"/>
+          <line x1="60" y1="64" x2="20" y2="66"/>
+          <line x1="60" y1="64" x2="100" y2="66"/>
+        </g>
+        <circle class="cluster-atom a1" cx="60" cy="20" r="6" fill="#E8B95C" />
+        <circle class="cluster-atom a2" cx="38" cy="42" r="7" fill="#4FD1C5" />
+        <circle class="cluster-atom a3" cx="82" cy="42" r="5" fill="#E8B95C" />
+        <circle class="cluster-atom a4" cx="60" cy="64" r="6.5" fill="#4FD1C5" />
+        <circle class="cluster-atom a5" cx="20" cy="66" r="5" fill="#E8B95C" />
+        <circle class="cluster-atom a6" cx="100" cy="66" r="5.5" fill="#4FD1C5" />
+      </svg>
+
+      <div class="flex flex-col items-center gap-1">
+        <span class="font-mono text-[11px] sm:text-xs tracking-[0.3em] text-mist">arturylab.dev</span>
+        <span class="text-[10px] tracking-[0.2em] text-mist/50"></span>
+      </div>
+    </div>
+
+  </div>
+
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
